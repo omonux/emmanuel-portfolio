@@ -1,40 +1,31 @@
-# emmanuel-portfolio
-My professional web design and cybersecurity portfolio for Fiverr and freelance clients.
-# 👋 Hi, I'm Emmanuel Blake
+# Emmanuel Omonu — OMONUX Portfolio
 
-Welcome to my professional portfolio for web design and cybersecurity services.
+A responsive personal portfolio for **Emmanuel Omonu**, an aspiring software developer, AI builder and cybersecurity learner based in Nigeria.
 
----
+## About
 
-## 🌍 About Me
+The site presents Emmanuel's independent software projects, current technical interests, learning journey and contact details. It is intentionally factual: projects are described as independent builds or experiments, and learning is not presented as professional certification or employment.
 
-I'm a freelance web designer and beginner ethical hacker based in Nigeria. I create fast, secure, and mobile-friendly websites. I'm also learning ethical hacking and cybersecurity through TryHackMe and Hack The Box.
+## Sections
 
----
+- Introduction and contact links
+- About
+- Selected projects: AgentForge, PhishGuard, Cyberdeck and OMONUX AI / Market Intelligence
+- Technical toolkit
+- Learning journey
+- Contact
 
-## 💼 Services I Offer
+## Run locally
 
-- 🌐 **Website Design** – clean, responsive designs using HTML, CSS, and Canva  
-- 🔐 **Cybersecurity Support** – basic website security, vulnerability checks  
-- 📝 **Technical Writing** – simple tech documentation and content  
-- 📢 **Virtual Assistance** – help with admin, emails, and online tasks
+No build step or package installation is required. Open `index.html` in a browser, or serve the folder with any static web server.
 
----
+## Deploy
 
-## 🧰 Tools & Skills
+This is a static site. It can be deployed using GitHub Pages, Netlify, Vercel or another static hosting provider. For GitHub Pages, select the repository's `main` branch and `/ (root)` as the publishing source after merging the portfolio update.
 
-- **HTML & CSS**
-- **Canva / Figma**
-- **Linux**
-- **TryHackMe / Hack The Box**
-- **Technical Support & Customer Service**
+## Contact
 
----
+- Email: emmanuelomonu709@gmail.com
+- GitHub: https://github.com/omonux
 
-## 📫 Contact Me
-
-- **Fiverr**: [fiverr.com/omonu123](https://www.fiverr.com/omonu123)  
-- **Email**: emmanuelomonu709@gmail.com  
-- **WhatsApp**: +234 9035440336
-
-Let’s work together and build something professional, secure, and valuable. 💻💡
+© OMONUX — Emmanuel Omonu.
